@@ -7,7 +7,7 @@
 `Java | JDBC | Servlet | JSP | Hibernate | ReactJS | MySQL`
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pradip2630-181717?style=flat&logo=github)](https://github.com/Pradip2630)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pradipshinde.dev@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat&logo=gmail&logoColor=white)](pradipshinde.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/pradip-shinde-a8637642a/)
 ![Location](https://img.shields.io/badge/Location-Pune,%20India-blue?style=flat)
 
@@ -18,7 +18,7 @@
 ## 👨‍💻 About Me
 
 - 🎓 Bachelor of Computer Science (2026), PAH Solapur University, 80.80%
-- ☕ Strong in Core Java, Java 8, OOP and JDBC
+- ☕ Strong in Core Java, Java 8, OOP   Advanced Java- Jdbc ,Servlet Framework=Hiberante, Spring ,Spring MVC,Spring Boot 
 - 🌐 Built web apps using Servlet, JSP, Hibernate and MySQL
 - ⚛️ Learning and building with ReactJS
 - 🔍 Seeking an entry-level Java / Full Stack Developer role in Pune
